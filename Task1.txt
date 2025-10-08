@@ -1,0 +1,23 @@
+Terminal Commands
+
+You have been introduced to a variety of terminal commands this week – fill out the table with an explanation for each command which says what it is used for.
+
+You may find it useful to run these commands in the terminal of Codespace to remind yourself.
+
+You should put your explanations between the | | characters.
+
+
+Command	Explanation
+
+pwd	| shows the folder/Location you’re currently in |
+ls	| lists everything in the current folder |
+cd directory_name | moves you into a specific folder |	
+cd .. |	goes back one folder |
+cd - | goes to the last folder you were in |
+mkdir directory_name | makes a new folder |	
+touch filename	| makes a new empty file |
+git status	| shows what’s changed or waiting to be saved |
+git add -A	| adds all changes ready to save |
+git commit -m ""  | saves the changes with a short message |
+git push	|  sends your saved work to github |
+git pull	| gets the newest version from github |
